@@ -1,0 +1,18 @@
+# Reference files (not part of the site)
+web-referencia-pascale.html
+styles-referencia-pascale.css
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# Node (npx serve)
+node_modules/

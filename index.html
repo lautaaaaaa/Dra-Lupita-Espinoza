@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dra. Lupita Espinoza — Ortodoncista en Zapopan, Jalisco. Brackets, ortodoncia y estética dental con humor y sin juicio. Primera consulta gratuita." />
+  <meta name="keywords" content="ortodoncista Zapopan, dentista Zapopan, brackets, ortodoncia, Dra. Lupita Espinoza, estética dental Jalisco" />
+  <meta property="og:title" content="Dra. Lupita Espinoza · Ortodoncista en Zapopan" />
+  <meta property="og:description" content="Brackets, sonrisas y cero juicios. Ortodoncia y estética dental en Zapopan, Jalisco. Primera consulta gratuita." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#8B4A8B" />
+
+  <title>Dra. Lupita Espinoza · Ortodoncista en Zapopan</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260606" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAV
+       ════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <!-- Logo -->
+        <a href="#" class="nav__logo" aria-label="Inicio Dra. Lupita Espinoza">
+          <span class="nav__logo-name">Dra. Lupita Espinoza</span>
+          <span class="nav__logo-sub">Ortodoncista · Zapopan</span>
+        </a>
+
+        <!-- Links -->
+        <ul class="nav__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#doctora">La Doctora</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+
+        <!-- Actions -->
+        <div class="nav__actions">
+          <a href="#booking" class="nav__cta">Agendar Cita</a>
+          <button class="nav__hamburger" aria-label="Menú" aria-expanded="false" id="nav-hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       HERO
+       ════════════════════════════════════════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Inicio">
+    <div class="hero__bg">
+      <img src="assets/img/hero.jpg"
+           alt="Consultorio dental moderno Dra. Lupita Espinoza en Zapopan"
+           loading="eager" fetchpriority="high" />
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="hero__portrait" aria-hidden="true">
+      <img src="assets/img/doctor-hero.jpg" alt="" />
+    </div>
+
+    <div class="container">
+      <div class="hero__content">
+
+        <div class="hero__eyebrow">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span class="hero__eyebrow-text">Ortodoncista · Zapopan · Jalisco</span>
+        </div>
+
+        <h1 class="hero__title">
+          Brackets, sonrisas<br>
+          <em>y cero juicios</em>
+        </h1>
+
+        <p class="hero__sub">
+          Ortodoncia con humor, estética dental sin tecnicismos y el cuidado cercano que tu sonrisa merece. Primera consulta gratuita.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Reservar Consulta Gratuita
+          </a>
+          <a href="https://wa.me/523325115568?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Lupita%20Espinoza."
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-ghost">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+            </svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       TRUST STRIP
+       ════════════════════════════════════════════════════════ -->
+  <section class="trust-strip" aria-label="Indicadores de confianza">
+    <div class="container">
+      <div class="trust-strip__grid">
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num" data-count-to="500" data-suffix="+">500+</span>
+          <span class="trust-strip__label">Pacientes satisfechos</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num">5.0 ⭐</span>
+          <span class="trust-strip__label">en Google Maps · 107 reseñas</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">😁</span>
+          <span class="trust-strip__label">Ortodoncia con humor y cercanía</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">🦷</span>
+          <span class="trust-strip__label">Especialista en brackets y ortodoncia</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       TESTIMONIOS / REVIEWS
+       ════════════════════════════════════════════════════════ -->
+  <section id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Testimonios</span>
+        <h2 id="testimonios-title">Lo que dicen mis pacientes</h2>
+        <p>Historias reales de gente que confió en la Dra. Lupita.</p>
+      </div>
+
+      <div class="reviews__grid">
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#D4A5D4" aria-hidden="true">D</div>
+              <div>
+                <span class="review-card__name">Dalia Soto</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Excelente experiencia, me sentí súper cómoda con la doctora, es muy linda y atenta, cualquier duda te la aclara... además su consultorio lo tiene súper limpio y bonito"</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#C8A2C8" aria-hidden="true">S</div>
+              <div>
+                <span class="review-card__name">Sam Madera</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"La mejor ortodoncista de Guadalajara! Y su consultorio está siempre impecable, limpio, y adornado los meses festivos"</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#B89FB8" aria-hidden="true">A</div>
+              <div>
+                <span class="review-card__name">Ana García</span>
+                <span class="review-card__date">Paciente verificada</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Estamos muy agradecidos de haber encontrado un dentista que de verdad sepa y trabaje bien... te explica todo el proceso, da opciones reales y soluciones a lo que necesitas"</p>
+        </div>
+
+      </div>
+
+      <p style="text-align:center; font-size:0.75rem; color:var(--text-mute); margin-top:1.5rem; font-style:italic;">
+        Reseñas verificadas de pacientes reales en Google.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       BEFORE / AFTER
+       ════════════════════════════════════════════════════════ -->
+  <section class="ba-section" aria-labelledby="ba-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Casos reales</span>
+        <h2 id="ba-title">Antes y después de brackets</h2>
+        <p>Desliza para ver la transformación de nuestras pacientes.</p>
+      </div>
+
+      <div class="ba-grid">
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="1" role="img" aria-label="Antes y después de ortodoncia con brackets">
+            <div class="ba-slider__before"><img src="assets/img/brackets-antes-1.png" alt="Antes brackets" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-1"><img src="assets/img/brackets-despues-1.png" alt="Después brackets" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-1" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Ortodoncia · Brackets</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="2" role="img" aria-label="Antes y después de limpieza dental">
+            <div class="ba-slider__before"><img src="assets/img/limpieza-antes-1.png" alt="Antes limpieza" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-2"><img src="assets/img/limpieza-despues-1.png" alt="Después limpieza" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-2" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Limpieza Dental Profesional</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="3" role="img" aria-label="Antes y después de estética dental">
+            <div class="ba-slider__before"><img src="assets/img/estetica-antes-1.png" alt="Antes estética" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-3"><img src="assets/img/estetica-despues-1.png" alt="Después estética" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-3" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Estética Dental</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="4" role="img" aria-label="Antes y después de resinas">
+            <div class="ba-slider__before"><img src="assets/img/resinas-antes-1.png" alt="Antes resinas" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-4"><img src="assets/img/resinas-despues-1.png" alt="Después resinas" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-4" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Resinas y Composites</div>
+        </div>
+
+      </div>
+
+      <p class="ba-note" style="color:rgba(248,248,246,0.75)">⚠️ Estas imágenes son de ejemplo.</p>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       BOOKING — AGENDA ONLINE
+       ════════════════════════════════════════════════════════ -->
+  <section id="booking" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Agenda tu consulta</span>
+        <h2 id="booking-title">Primera consulta gratuita</h2>
+        <p>Escribenos por WhatsApp y agendamos tu cita en segundos.</p>
+      </div>
+
+      <div class="booking-grid">
+
+        <!-- LEFT: Calendar widget -->
+        <div class="booking-widget reveal" aria-label="Sistema de agenda online">
+
+          <div class="booking-widget-header">
+            <h3>Consulta gratuita con la Dra. Lupita</h3>
+            <p>Selecciona el día y horario disponible</p>
+          </div>
+
+          <!-- Month navigation -->
+          <div class="booking-month">
+            <button class="booking-nav" id="booking-prev" aria-label="Mes anterior" disabled>‹</button>
+            <span class="booking-month-label" id="booking-month-label">Junio 2026</span>
+            <button class="booking-nav" id="booking-next" aria-label="Mes siguiente">›</button>
+          </div>
+
+          <!-- Weekday headers -->
+          <div class="booking-weekdays" aria-hidden="true">
+            <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span>
+            <span>Vi</span><span>Sá</span><span>Do</span>
+          </div>
+
+          <!-- Calendar grid — JS fills this -->
+          <div class="booking-days" id="booking-days" role="grid" aria-label="Selecciona una fecha disponible"></div>
+
+          <!-- Time slots (hidden until day selected) -->
+          <div class="booking-slots" id="booking-slots" hidden aria-live="polite">
+            <p class="booking-slots-label">Horarios disponibles</p>
+            <div class="booking-slots-grid">
+              <button class="slot" data-time="9:00 AM">9:00 AM</button>
+              <button class="slot" data-time="9:30 AM">9:30 AM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">10:00 AM</button>
+              <button class="slot" data-time="10:30 AM">10:30 AM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">11:00 AM</button>
+              <button class="slot" data-time="11:30 AM">11:30 AM</button>
+              <button class="slot" data-time="2:00 PM">2:00 PM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">2:30 PM</button>
+              <button class="slot" data-time="3:00 PM">3:00 PM</button>
+              <button class="slot" data-time="4:00 PM">4:00 PM</button>
+            </div>
+          </div>
+
+          <!-- Minimal form -->
+          <div class="booking-form-wrap" id="booking-form-wrap" hidden>
+            <form class="booking-form" id="booking-form" novalidate>
+              <input type="text" placeholder="Tu nombre" class="booking-input" required aria-label="Tu nombre" />
+              <input type="tel" placeholder="Tu teléfono o WhatsApp" class="booking-input" required aria-label="Tu teléfono" />
+              <button type="submit" class="btn btn-primary btn-full booking-confirm">
+                Confirmar turno
+              </button>
+            </form>
+          </div>
+
+          <!-- Success state -->
+          <div class="booking-success" id="booking-success" hidden>
+            <div class="booking-success-icon" aria-hidden="true">🕐</div>
+            <p><strong>¡Próximamente disponible!</strong></p>
+            <p class="booking-success-sub">El sistema de agenda online estará activo muy pronto. Por ahora, escríbenos por WhatsApp y te respondemos al toque.</p>
+          </div>
+
+          <p class="booking-demo-label" aria-hidden="true">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Sistema de agenda seguro · Confirmación en menos de 24 hs
+          </p>
+
+        </div>
+
+        <!-- RIGHT: Contact block -->
+        <div class="booking-contact reveal">
+          <div class="booking-contact-inner">
+            <span class="section-kicker">O contáctanos directo</span>
+            <h3>¿Preferís hablar con nosotros?</h3>
+            <p>Respondemos en menos de una hora durante el horario de atención.</p>
+
+            <a href="https://wa.me/523325115568?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Lupita%20Espinoza."
+               target="_blank" rel="noopener noreferrer"
+               class="booking-wa-btn"
+               aria-label="Escribir por WhatsApp a la Dra. Lupita">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+              </svg>
+              Escribir por WhatsApp
+            </a>
+
+            <a href="tel:+523325115568" class="booking-phone-btn" aria-label="Llamar a la Dra. Lupita">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.21 9.69a19.79 19.79 0 01-3.07-8.67A2 2 0 012.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +52 33 2511 5568
+            </a>
+
+            <div class="booking-info-item">
+              <strong>Primera consulta</strong>
+              <span>Completamente gratuita · Sin compromiso</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Especialista en ortodoncia</strong>
+              <span>Brackets y tratamientos personalizados</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Ubicación premium</strong>
+              <span>Av. Sierra de Mazamitla 5110, Las Águilas</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SERVICES
+       ════════════════════════════════════════════════════════ -->
+  <section id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">¿Qué necesitas?</span>
+        <h2 id="servicios-title">Servicios dentales integrales</h2>
+        <p>Ortodoncia, estética, pediatría y mucho más. Todo en un solo lugar.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card service-card--featured">
+          <div class="service-card__img">
+            <img src="assets/img/service-brackets.jpg" alt="Ortodoncia y brackets" loading="lazy" />
+            <div class="service-card__badges">
+              <span class="badge badge-laser">✨ Especialidad principal</span>
+            </div>
+          </div>
+          <div class="service-card__body">
+            <span class="section-kicker">Lo nuestro</span>
+            <h3 class="service-card__title">Ortodoncia & Brackets</h3>
+            <p class="service-card__desc">Alineación perfecta de tu sonrisa con brackets convencionales o transparentes. Tratamientos personalizados y resultados que valen la pena.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-limpieza.png" alt="Limpiezas dentales profesionales" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Limpiezas Dentales</h3>
+            <p class="service-card__desc">Remoción de sarro y placa. Sin dolor, rápido y efectivo. Prevención es lo mejor.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-resinas.jpg" alt="Resinas y composites dentales" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Resinas & Composites</h3>
+            <p class="service-card__desc">Reparación de caries y restauraciones estéticas. Color y forma perfecta.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-estetica.jpg" alt="Odontología estética" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Estética Dental</h3>
+            <p class="service-card__desc">Sonrisa de película. Blanqueamientos, microabrasión y más opciones para brillar.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-pediatrica.jpg" alt="Odontología pediátrica" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Pediatría Dental</h3>
+            <p class="service-card__desc">Cuidado especial para niños. Amigable, sin miedo y con mucho humor.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-general.webp" alt="Odontología general" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Odontología General</h3>
+            <p class="service-card__desc">Controles, endodoncias, extracciones. Todo lo que tu boca necesita.</p>
+            <a href="#booking" class="service-card__link">Agendar cita →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       ABOUT / DOCTOR
+       ════════════════════════════════════════════════════════ -->
+  <section id="doctora" aria-labelledby="doctora-title">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about__img-wrap reveal">
+          <img class="about__img"
+               src="assets/img/doctor.jpg"
+               alt="Dra. Lupita Espinoza — Ortodoncista en Zapopan"
+               loading="lazy" />
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section-kicker">Sobre la doctora</span>
+          <h2 class="about__name" id="doctora-title">Dra. Lupita Espinoza</h2>
+          <p class="about__title">Cirujano Dentista, Ortodoncista</p>
+
+          <p class="about__bio">
+            Soy la Dra. Lupita y creo que ir al dentista no tiene que ser aterrador ni aburrido.
+            Me especialicé en ortodoncia porque me apasiona ver sonrisas transformadas y el impacto que eso tiene en la vida de las personas.
+            Trabajo con evidencia, tecnología al día y sobre todo con mucho humor y cercanía.
+          </p>
+          <p class="about__bio">
+            Mi tono es cercano, mis explicaciones sin tecnicismos, y mi consultorio está diseñado para que te sientas cómodo y hasta disfrutes la experiencia.
+            Atiendo a toda la familia: desde niños (sin miedo) hasta adultos. Porque tu salud bucal merece profesionalismo, pero también que te rías un poco en el camino.
+          </p>
+          <p class="about__bio">
+            <em>"Sonrisas rectas, pacientes felices, y mucho humor. Eso somos nosotros."</em>
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FAQ
+       ════════════════════════════════════════════════════════ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Preguntas frecuentes</span>
+        <h2 id="faq-title">Todo lo que te preguntas</h2>
+        <p>Las dudas más comunes antes de agendar.</p>
+      </div>
+
+      <details class="faq-item reveal" open>
+        <summary>
+          ¿Cuánto tiempo dura un tratamiento de brackets?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Depende de cada caso. En promedio, entre 18 a 24 meses. Algunos menos, otros un poco más. En la consulta inicial hacemos un diagnóstico exacto y te decimos el timeline y el costo final sin sorpresas.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Cómo agendo una cita?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Super simple: escríbenos por WhatsApp al +52 33 2511 5568. Nos dices qué día/hora prefieres y confirmamos al toque. No hay llamadas telefónicas, todo es por WhatsApp.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿La primera consulta cuesta?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Nope, es gratis. Hacemos diagnóstico completo, fotos, evaluación y te explicamos todo sin compromiso. Así conoces el consultorio, conoces la onda y decides si es para ti.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Atienden niños? ¿Sin miedo?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Sí, amiga/o. Atendemos niños desde pequeñitos. El consultorio está pensado para ellos, les explico con humor y sin tecnicismos. Muchos pacientes traen a sus hermanos porque se corre la voz.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Dónde está el consultorio?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Av. Sierra de Mazamitla 5110, Local A, Las Águilas, Zapopan. Fácil acceso, estacionamiento disponible. Puedes verlo en Google Maps bajo "Dental Smile" o "Dra. Lupita Espinoza".
+        </p>
+      </details>
+
+      <div class="faq-cta reveal">
+        <p>¿Otra duda? Escríbeme sin filtro.</p>
+        <a href="https://wa.me/523325115568?text=Hola%20Dra.%20Lupita%2C%20tengo%20una%20pregunta..."
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-primary">
+          Escribir por WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       LOCATION
+       ════════════════════════════════════════════════════════ -->
+  <section id="ubicacion" aria-labelledby="ubicacion-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Nos encontramos en</span>
+        <h2 id="ubicacion-title">Ubicación</h2>
+        <p>Zona Las Águilas, Zapopan — fácil acceso y estacionamiento.</p>
+      </div>
+
+      <div class="locations-grid reveal">
+
+        <div class="location-info">
+          <h3>Dental Smile · Dra. Lupita Espinoza</h3>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              Av. Sierra de Mazamitla 5110-Local A<br>Las Águilas, 45080<br>Zapopan, Jalisco, México
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📱</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/523325115568" style="color:var(--gold-dark)">+52 33 2511 5568</a>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Horario</strong>
+              Abre 9:00 a.m. los lunes (Confirma días completos al agendar)
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🚗</span>
+            <div>
+              <strong>Estacionamiento</strong>
+              Disponible en la zona
+            </div>
+          </div>
+
+          <div style="margin-top:1.75rem">
+            <a href="#booking" class="btn btn-primary" style="display:inline-flex">
+              Agendar consulta gratuita
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal">
+          <iframe
+            title="Ubicación Dra. Lupita Espinoza — Zapopan"
+            src="https://maps.google.com/maps?q=Av.+Sierra+de+Mazamitla+5110%2C+Las+Aguilas%2C+Zapopan%2C+Jalisco&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Mapa con la ubicación de Dental Smile">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <span class="footer__logo">Dra. Lupita Espinoza</span>
+          <span class="footer__logo-sub">Ortodoncista · Zapopan</span>
+          <p>Ortodoncia con humor, estética dental sin tecnicismos y el cuidado cercano que tu sonrisa merece. Zapopan, Jalisco.</p>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Servicios</span>
+          <ul class="footer__col-links">
+            <li><a href="#servicios">Ortodoncia & Brackets</a></li>
+            <li><a href="#servicios">Limpiezas Dentales</a></li>
+            <li><a href="#servicios">Estética Dental</a></li>
+            <li><a href="#servicios">Pediatría Dental</a></li>
+            <li><a href="#servicios">Resinas & Composites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Consultorio</span>
+          <ul class="footer__col-links">
+            <li><a href="#doctora">Sobre la Doctora</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Contacto</span>
+          <ul class="footer__col-links">
+            <li>
+              <a href="https://wa.me/523325115568?text=Hola%2C%20quiero%20agendar%20una%20consulta%20gratuita."
+                 target="_blank" rel="noopener noreferrer">
+                WhatsApp: +52 33 2511 5568
+              </a>
+            </li>
+            <li><a href="#ubicacion">Av. Sierra de Mazamitla 5110</a></li>
+            <li><a href="#booking">Agendar consulta gratuita</a></li>
+            <li>
+              <a href="https://www.instagram.com/dra.lupitaespinoza/"
+                 target="_blank" rel="noopener noreferrer">
+                Instagram: @dra.lupitaespinoza
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Dra. Lupita Espinoza · Ortodoncista · Zapopan, Jalisco</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/dra.lupitaespinoza/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="Instagram de la Dra. Lupita">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@l_upita9"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="TikTok de la Dra. Lupita">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.1 1.75 2.9 2.9 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-.96-.1z"/></svg>
+          </a>
+          <a href="https://www.threads.net/@dra.lupitaespinoza"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="Threads de la Dra. Lupita">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+       ════════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/523325115568?text=Hola%2C%20quiero%20agendar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Lupita."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-float"
+     id="wa-float"
+     aria-label="Agendar por WhatsApp con la Dra. Lupita">
+    <svg class="wa-float__icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+    </svg>
+    <span class="wa-float__text">¿Hablamos?</span>
+  </a>
+
+  <!-- ════════════════════════════════════════════════════════
+       SCRIPTS
+       ════════════════════════════════════════════════════════ -->
+  <script defer src="lib/gsap.min.js?v=20260606"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260606"></script>
+  <script defer src="main.js?v=20260606"></script>
+
+</body>
+</html>
